@@ -1,0 +1,27 @@
+Variable,Tipo de Variable,Descripcion
+Código de la Institución,Cualitativa nominal (código),Identificador numérico único asignado a la institución de educación superior (IES).
+IES Padre,Cualitativa nominal (código),Código de la institución matriz cuando el registro corresponde a una seccional.
+Institución de Educación Superior (IES),Cualitativa nominal,Nombre de la institución de educación superior que reporta la matrícula.
+Principal o Seccional,Cualitativa nominal (dicotómica),Indica si el registro corresponde a la sede principal o a una seccional de la IES.
+Id_Sector,Cualitativa nominal (código),Código del sector al que pertenece la IES (oficial o privado).
+Id_Caracter,Cualitativa nominal (código),Código del carácter académico de la IES (universidad, institución tecnológica, técnica profesional, etc.).
+Código del departamento(IES),Cualitativa nominal (código),Código DANE del departamento donde tiene domicilio la IES.
+Departamento de domicilio de la IES,Cualitativa nominal,Nombre del departamento donde tiene su domicilio la IES.
+Código del Municipio(IES),Cualitativa nominal (código),Código DANE del municipio de domicilio de la IES.
+Municipio de domicilio de la IES,Cualitativa nominal,Nombre del municipio de domicilio de la IES.
+Código SNIES delprograma,Cualitativa nominal (código),Código único del programa académico en el Sistema Nacional de Información de la Educación Superior (SNIES).
+Programa Académico,Cualitativa nominal,Nombre del programa académico ofrecido por la IES.
+Id_Nivel,Cualitativa nominal (código),Código del nivel de formación (pregrado o posgrado).
+Id_Nivel_Formacion,Cualitativa ordinal (código),Código del nivel de formación específico (técnico, tecnológico, universitario, especialización, maestría, doctorado).
+Id_Metodologia,Cualitativa nominal (código),Código de la metodología del programa (presencial, a distancia, virtual).
+Id_Area,Cualitativa nominal (código),Código del área de conocimiento del programa según la clasificación SNIES.
+Id_Nucleo,Cualitativa nominal (código),Código del núcleo básico del conocimiento (NBC) del programa.
+Núcleo Básico del Conocimiento (NBC),Cualitativa nominal,Nombre del núcleo básico del conocimiento (NBC) al que pertenece el programa académico.
+Código del Departamento(Programa),Cualitativa nominal (código),Código DANE del departamento donde se ofrece el programa académico.
+Departamento de oferta del programa,Cualitativa nominal,Nombre del departamento donde se ofrece el programa académico.
+Código del Municipio(Programa),Cualitativa nominal (código),Código DANE del municipio donde se ofrece el programa académico.
+Municipio de oferta del programa,Cualitativa nominal,Nombre del municipio donde se ofrece el programa académico.
+"Id Género,Cualitativa nominal (dicotómica),""Código del género de los estudiantes matriculados. Verifica los valores únicos en tu archivo (table(datos_matricula$genero)) para confirmar la codificación exacta (usualmente 1 = Hombre, 2 = Mujer)."""
+Año,Cuantitativa discreta / temporal,Año calendario al que corresponde el registro de matrícula (2015 a 2021).
+Semestre,Cualitativa ordinal,Semestre académico al que corresponde el registro (1 o 2).
+Total Matriculados,Cuantitativa discreta,Número de estudiantes matriculados para esa combinación de programa, IES, año y semestre.
